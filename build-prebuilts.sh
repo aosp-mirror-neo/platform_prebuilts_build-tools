@@ -240,7 +240,6 @@ EOF
     )
     SOONG_JAVA_LIBRARIES=(
         javac_extractor.jar
-        ktfmt.jar
         turbine.jar
     )
     if [[ $OS == "linux" ]]; then
